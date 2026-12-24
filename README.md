@@ -241,6 +241,7 @@ Here, I shared the solutions to LeetCode problems that I solve daily.
 | [0013-roman-to-integer](https://github.com/harshit-ag5965/Leetcode-Solutions/tree/main/LeetCode/Easy/0013-roman-to-integer/) | Easy |
 | [0069-sqrtx](https://github.com/harshit-ag5965/Leetcode-Solutions/tree/main/LeetCode/Easy/0069-sqrtx/) | Easy |
 | [0268-missing-number](https://github.com/harshit-ag5965/Leetcode-Solutions/tree/main/LeetCode/Easy/0268-missing-number/) | Easy |
+| [0319-bulb-switcher](https://github.com/harshit-ag5965/Leetcode-Solutions/tree/main/LeetCode/Medium/0319-bulb-switcher/) | Medium |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/harshit-ag5965/Leetcode-Solutions/tree/main/LeetCode/Medium/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/harshit-ag5965/Leetcode-Solutions/tree/main/LeetCode/Medium/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [0486-predict-the-winner](https://github.com/harshit-ag5965/Leetcode-Solutions/tree/main/LeetCode/Medium/0486-predict-the-winner/) | Medium |
@@ -709,6 +710,7 @@ Here, I shared the solutions to LeetCode problems that I solve daily.
 ## Brainteaser
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0319-bulb-switcher](https://github.com/harshit-ag5965/Leetcode-Solutions/tree/main/LeetCode/Medium/0319-bulb-switcher/) | Medium |
 | [2396-strictly-palindromic-number](https://github.com/harshit-ag5965/Leetcode-Solutions/tree/main/LeetCode/Medium/2396-strictly-palindromic-number/) | Medium |
 ## Graph Theory
 | Problem Name | Difficulty |
