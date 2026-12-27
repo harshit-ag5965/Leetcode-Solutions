@@ -298,6 +298,7 @@ Here, I shared the solutions to LeetCode problems that I solve daily.
 | [3871-count-commas-in-range-ii](https://github.com/harshit-ag5965/Leetcode-Solutions/tree/main/LeetCode/Medium/3871-count-commas-in-range-ii/) | Medium |
 | [3876-construct-uniform-parity-array-ii](https://github.com/harshit-ag5965/Leetcode-Solutions/tree/main/LeetCode/Medium/3876-construct-uniform-parity-array-ii/) | Medium |
 | [3886-sum-of-sortable-integers](https://github.com/harshit-ag5965/Leetcode-Solutions/tree/main/LeetCode/Hard/3886-sum-of-sortable-integers/) | Hard |
+| [3894-traffic-signal-color](https://github.com/harshit-ag5965/Leetcode-Solutions/tree/main/LeetCode/Easy/3894-traffic-signal-color/) | Easy |
 | [3895-count-digit-appearances](https://github.com/harshit-ag5965/Leetcode-Solutions/tree/main/LeetCode/Medium/3895-count-digit-appearances/) | Medium |
 | [3908-valid-digit-number](https://github.com/harshit-ag5965/Leetcode-Solutions/tree/main/LeetCode/Easy/3908-valid-digit-number/) | Easy |
 ## Dynamic Programming
@@ -647,6 +648,7 @@ Here, I shared the solutions to LeetCode problems that I solve daily.
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/harshit-ag5965/Leetcode-Solutions/tree/main/LeetCode/Hard/3841-palindromic-path-queries-in-a-tree/) | Hard |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/harshit-ag5965/Leetcode-Solutions/tree/main/LeetCode/Medium/3863-minimum-operations-to-sort-a-string/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/harshit-ag5965/Leetcode-Solutions/tree/main/LeetCode/Easy/3884-first-matching-character-from-both-ends/) | Easy |
+| [3894-traffic-signal-color](https://github.com/harshit-ag5965/Leetcode-Solutions/tree/main/LeetCode/Easy/3894-traffic-signal-color/) | Easy |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/harshit-ag5965/Leetcode-Solutions/tree/main/LeetCode/Medium/3970-shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium |
 | [3983-subsequence-after-one-replacement](https://github.com/harshit-ag5965/Leetcode-Solutions/tree/main/LeetCode/Medium/3983-subsequence-after-one-replacement/) | Medium |
 ## Sliding Window
@@ -759,6 +761,7 @@ Here, I shared the solutions to LeetCode problems that I solve daily.
 | [3561-resulting-string-after-adjacent-removals](https://github.com/harshit-ag5965/Leetcode-Solutions/tree/main/LeetCode/Medium/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3842-toggle-light-bulbs](https://github.com/harshit-ag5965/Leetcode-Solutions/tree/main/LeetCode/Easy/3842-toggle-light-bulbs/) | Easy |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/harshit-ag5965/Leetcode-Solutions/tree/main/LeetCode/Medium/3867-sum-of-gcd-of-formed-pairs/) | Medium |
+| [3894-traffic-signal-color](https://github.com/harshit-ag5965/Leetcode-Solutions/tree/main/LeetCode/Easy/3894-traffic-signal-color/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
