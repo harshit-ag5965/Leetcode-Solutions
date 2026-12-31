@@ -733,6 +733,7 @@ Here, I shared the solutions to LeetCode problems that I solve daily.
 | ------- | ------- |
 | [0210-course-schedule-ii](https://github.com/harshit-ag5965/Leetcode-Solutions/tree/main/LeetCode/Medium/0210-course-schedule-ii/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/harshit-ag5965/Leetcode-Solutions/tree/main/LeetCode/Hard/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
+| [1791-find-center-of-star-graph](https://github.com/harshit-ag5965/Leetcode-Solutions/tree/main/LeetCode/Easy/1791-find-center-of-star-graph/) | Easy |
 | [2076-process-restricted-friend-requests](https://github.com/harshit-ag5965/Leetcode-Solutions/tree/main/LeetCode/Hard/2076-process-restricted-friend-requests/) | Hard |
 | [2097-valid-arrangement-of-pairs](https://github.com/harshit-ag5965/Leetcode-Solutions/tree/main/LeetCode/Hard/2097-valid-arrangement-of-pairs/) | Hard |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/harshit-ag5965/Leetcode-Solutions/tree/main/LeetCode/Medium/2492-minimum-score-of-a-path-between-two-cities/) | Medium |
